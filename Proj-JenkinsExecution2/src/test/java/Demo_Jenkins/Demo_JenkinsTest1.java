@@ -9,7 +9,7 @@ public class Demo_JenkinsTest1 {
 public void DemoJenkins() {
 		
 		Reporter.log(">>>>>>>>*****Hi from Jenkins******<<<<<<<",true);
-		
+		Reporter.log(">>>>>>>>*****Hi from Jenkins 2.0******<<<<<<<",true);
 	}
 
 }
